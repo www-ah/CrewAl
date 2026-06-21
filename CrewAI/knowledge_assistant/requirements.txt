@@ -1,0 +1,8 @@
+crewai
+chromadb
+pypdf
+langchain-community
+langchain-text-splitters
+python-dotenv
+streamlit
+sentence-transformers
